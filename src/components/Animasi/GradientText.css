@@ -1,0 +1,63 @@
+.animated-gradient-text {
+  position: relative;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  overflow: visible; /* biar background tidak terpotong */
+  cursor: pointer;
+  max-width: 100%; /* optional */
+}
+.gradient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-size: 300% 100%;
+  animation: gradient 8s linear infinite; /* tambahkan durasi */
+  border-radius: inherit;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.gradient-overlay::before {
+  content: "";
+  position: absolute;
+  top: -10px; /* beri margin supaya background lebih besar */
+  left: -10px;
+  right: -10px;
+  bottom: -10px;
+  background-color: #060010; /* optional */
+  border-radius: 0; /* atau sesuai kebutuhan */
+  z-index: -1;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.text-content {
+  display: inline-block;
+  position: relative;
+  z-index: 2;
+  background-size: 300% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: gradient 8s linear infinite; /* tambahkan durasi */
+  text-shadow: 0 0 8px rgba(64, 255, 170, 0.8),
+               0 0 12px rgba(64, 121, 255, 0.6);
+}

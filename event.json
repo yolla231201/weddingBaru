@@ -1,0 +1,49 @@
+{
+  "targetDate": "2025-12-21T10:00:00",
+  "location": "Hotel Aston Kupang",
+  "locationMap": "https://www.google.com/maps?q=Hotel+Aston+Kupang&output=embed",
+  "title": "Save The Date",
+  "message": [
+    {
+      "HomePage": "Dengan penuh rasa syukur kami mengundang, Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu di hari bahagia kami",
+      "eventTime": "Dengan segala kerendahan hati dan sukacita, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri hari bahagia kami.",
+      "Thankyou": "Menjadi sebuah kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dalam hari bahagia kami. Terima kasih atas segala ucapan, doa, dan perhatian yang diberikan. Sampai jumpa di hari bahagia kami."
+    }
+  ],
+  "agenda": [
+    {
+      "title": "Akad Nikah",
+      "date": "21 Desember 2025",
+      "time": "10:00 WIB",
+      "location": "Hotel Aston Kupang"
+    },
+    {
+      "title": "Resepsi",
+      "date": "21 Desember 2025",
+      "time": "12:00 WIB",
+      "location": "Hotel Aston Kupang"
+    }
+  ],
+  "Love_Story": [
+    {
+      "date": "Januari 2020",
+      "text": "Pertemuan pertama kami terjadi secara tak terduga, penuh senyum dan rasa penasaran. Saat itu kami belum banyak bicara, namun dari tatapan pertama sudah ada rasa hangat yang berbeda."
+    },
+    {
+      "date": "Maret 2020",
+      "text": "Kami mulai saling mengenal lebih dalam dan berbagi banyak cerita. Obrolan sederhana berkembang menjadi diskusi panjang tentang mimpi, cita-cita, bahkan hal-hal kecil yang membuat hari-hari kami terasa istimewa."
+    },
+    {
+      "date": "Agustus 2021",
+      "text": "Hubungan semakin kuat, penuh doa dan restu dari keluarga. Dukungan orang terdekat membuat kami semakin yakin untuk melangkah bersama dan saling menguatkan dalam suka maupun duka."
+    },
+    {
+      "date": "Desember 2022",
+      "text": "Lamaran resmi disaksikan keluarga besar dengan penuh kebahagiaan. Momen ini menjadi bukti nyata keseriusan kami untuk menapaki perjalanan hidup bersama dengan doa yang mengiringi."
+    },
+    {
+      "date": "Agustus 2025",
+      "text": "Kami memutuskan untuk mengikat janji suci dalam pernikahan. Sebuah babak baru dimulai, penuh harapan, cinta, dan doa agar perjalanan ini menjadi kisah indah yang abadi selamanya."
+    }
+  ]
+}
